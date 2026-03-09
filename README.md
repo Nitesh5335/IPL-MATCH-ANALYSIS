@@ -44,3 +44,10 @@ NumPy – Numerical operations
 Matplotlib – Data visualization
 
 Seaborn – Statistical plotting
+
+
+
+
+IF YOU WANT TO CLONE THE REPOSITORY THE USE BELOW LINE 
+
+git clone https://github.com/Nitesh5335/IPL-MATCH-ANALYSIS.git
